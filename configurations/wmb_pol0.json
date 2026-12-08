@@ -1,16 +1,15 @@
 {
-  "avg_normalized_score": 0.9991405732182312,
   "params": {
     "alg": "wmb",
     "conflict-threshold": 2000,
     "it-num": 1900,
     "p-unsat-obv": 0.8,
-    "p-unknown-obv": 0.8500000000000001,
-    "pol-obv": 0.9500000000000001,
+    "p-unknown-obv": 0.85,
+    "pol-obv": 0.95,
     "polarity-heuristic": "pol0",
     "shift": "noshift",
     "tolerance-p-unsat": 100,
     "tolerance-p-unknown": 0
   },
-  "solver_args": "-alg=wmb -conflict-threshold=2000 -it-num=1900 -p-unsat-obv=0.8 -p-unknown-obv=0.8500000000000001 -pol-obv=0.9500000000000001 -polarity-heuristic=pol0 -shift=noshift -tolerance-p-unsat=100 -tolerance-p-unknown=0"
+  "solver_args": "--alg=wmb --conflict-threshold=2000 --it-num=1900 --p-unsat-obv=0.8 --p-unknown-obv=0.85 --pol-obv=0.95 --polarity-heuristic=pol0 --shift=noshift --tolerance-p-unsat=100 --tolerance-p-unknown=0"
 }
