@@ -1,0 +1,5 @@
+name: weaksbls-env
+channels:
+  - conda-forge
+dependencies:
+  - clingo=5.8.0

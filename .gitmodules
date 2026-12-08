@@ -1,0 +1,3 @@
+[submodule "src/weaksatbasedls_c/cpp/src/utils/args-parser"]
+	path = src/weaksatbasedls_c/cpp/src/utils/args-parser
+	url = https://github.com/igormironchik/args-parser.git

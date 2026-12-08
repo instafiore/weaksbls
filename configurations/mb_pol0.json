@@ -1,0 +1,16 @@
+{
+  "avg_normalized_score": 0.9899999999999999,
+  "params": {
+    "alg": "mb",
+    "conflict-threshold": 3000,
+    "it-num": 200,
+    "p-unsat-obv": 1.0,
+    "p-unknown-obv": 0.9,
+    "pol-obv": 0.8,
+    "polarity-heuristic": "pol0",
+    "shift": "mixed",
+    "tolerance-p-unsat": 100,
+    "tolerance-p-unknown": 100
+  },
+  "solver_args": "-alg=mb -conflict-threshold=3000 -it-num=200 -p-unsat-obv=1.0 -p-unknown-obv=0.9 -pol-obv=0.8 -polarity-heuristic=pol0 -shift=mixed -tolerance-p-unsat=100 -tolerance-p-unknown=100"
+}

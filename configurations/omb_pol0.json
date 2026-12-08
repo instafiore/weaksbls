@@ -1,0 +1,16 @@
+{
+  "avg_normalized_score": 0.9945002537859816,
+  "params": {
+    "alg": "omb-c",
+    "conflict-threshold": 4000,
+    "it-num": 100,
+    "p-unsat-obv": 1.0,
+    "p-unknown-obv": 0.8500000000000001,
+    "pol-obv": 1.0,
+    "polarity-heuristic": "pol0",
+    "shift": "mixed",
+    "tolerance-p-unsat": 100,
+    "tolerance-p-unknown": 0
+  },
+  "solver_args": "-alg=omb-c -conflict-threshold=4000 -it-num=100 -p-unsat-obv=1.0 -p-unknown-obv=0.8500000000000001 -pol-obv=1.0 -polarity-heuristic=pol0 -shift=mixed -tolerance-p-unsat=100 -tolerance-p-unknown=0"
+}
